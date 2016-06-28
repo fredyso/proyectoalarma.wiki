@@ -34,7 +34,7 @@ o	**Fotos de prevención.**
 
 El usuario tendrá la opción de capturar la imagen cuando sea necesario, este se guardara. 
 
-REQUERIMIENTOS NO FUNCIONALES:
+**# REQUERIMIENTOS NO FUNCIONALES:**
 
 •	**Plataforma.**
 
@@ -56,5 +56,6 @@ Protoboard.
 Otros componentes que sean necesarios.
 
 **# Integrantes:** Fredy Salazar Osnayo.
+
 	     Fany Quispe Tello.
 
