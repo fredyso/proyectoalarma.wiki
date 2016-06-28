@@ -3,12 +3,17 @@
 Aplicación móvil en plataforma android capaz de visualizar visitas domiciliarias con arduino.
 
 OBJETIVO GENERAL.
+
 Este proyecto tiene como objetivo principal diseñar una aplicación en plataforma android para visualizar visitas domiciliaras mediante un arduino y cámara.
 
 # **REQUERIMIENTOS FUNCIONALES:**
+
 •	Compatibilidad:
+
 La aplicación que se desarrollara funcionara solo en plataforma (Android) ya que para su implementación se utilizara los últimos recursos que se encuentra de Android por ejemplo las librerías y otros recursos que cuenta. 
+
 •	Uso
+
 El uso de la aplicación es pensado principalmente para todas las personas que requieren una seguridad en su vivienda.
 
 •	Funciones
