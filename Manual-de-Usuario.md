@@ -1,1 +1,1 @@
-Aqui Manual De Usuario
+[Click aqui para ver el Manual de Usuario](https://onedrive.live.com/?id=9CD0F95ACAA5F73C%21119&cid=9CD0F95ACAA5F73C)
