@@ -31,18 +31,29 @@ lo cual esto permitirá al usuario controlar desde su móvil. mediante su voz
 
 •	**Lenguaje de programación.**
 
-Para el desarrollo de la aplicacion de utilizara el lenguaje Java el editor Netbeans  
+Para el desarrollo de la aplicacion de utilizara el lenguaje Java el editor Netbeans.
+  
+Librerias:
 
+PanamaGit
+
+Talking Java SDK
 para programar la funcionalidad del arduino uno se empleara en Editor Arduino.
 
 •	**Materiales necesarios.**
 
 Arduino Uno.
+
 Protoboard.
+
 Leds.
+
 Zumbador.
+
 Sensor de Movimiento
+
 Bluetooth.
+
 Cables necesarios.
 
 **# Integrantes:** Fredy Salazar Osnayo.
