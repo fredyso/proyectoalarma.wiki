@@ -1,0 +1,1 @@
+hola aqui el manual de desarrollador
