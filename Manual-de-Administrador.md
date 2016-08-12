@@ -1,1 +1,1 @@
-Aqui el Manual de Administrador
+![asad](C:\Users\i3\Pictures)Aqui el Manual de Administrador
