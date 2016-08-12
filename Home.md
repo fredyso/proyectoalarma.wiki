@@ -13,7 +13,7 @@ El uso de la aplicación es pensado principalmente para todas las personas que r
 
 •	Funciones
 
-o	**Alarma móvil**
+o	**Alarma móvil y control domotica a través de voz**
 
  
 o	**Ingreso a la aplicación**
@@ -49,5 +49,5 @@ Cables necesarios.
 
 	           Fany Quispe Tello.
 
-                   Jhonatan Smith Zea Huaman.
+                  Jhonatan Smith Zea Huaman.
 
