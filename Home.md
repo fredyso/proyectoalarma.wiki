@@ -1,61 +1,53 @@
 **NOMBRE DEL PROYECTO.**
 
-Aplicación móvil en plataforma android capaz de visualizar visitas domiciliarias con arduino.
+IMPLEMENTACION Y DESARROLLO DE SISTEMA DE ALARMA CON ARDUINO UNO CONTRALADO DESDE EL MOVIL CON VOZ 
 
 OBJETIVO GENERAL.
-
-Este proyecto tiene como objetivo principal diseñar una aplicación en plataforma android para visualizar visitas domiciliaras mediante un arduino y cámara.
+principal diseñar un sistema de alarma para una vivienda inteligente y hacer un prototipo de ese diseño mediante una maqueta en la que se represente una vivienda unifamiliar. Se va a optar por ofrecer un sistema de alarma con una funcionalidad muy básica. Concretamente se pretende poder controlar la iluminación, un sencillo control de alarma para la detección de intrusos. Para controlar todos estos aspectos se pretende crear una interfaz mediante un móvil.
 
 ## # **REQUERIMIENTOS FUNCIONALES:**
 
-•	Compatibilidad:
-
-La aplicación que se desarrollara funcionara solo en plataforma (Android) ya que para su implementación se utilizara los últimos recursos que se encuentra de Android por ejemplo las librerías y otros recursos que cuenta. 
-
 •	Uso
 
-El uso de la aplicación es pensado principalmente para todas las personas que requieren una seguridad en su vivienda.
+El uso de la aplicación es pensado principalmente para todas las personas que requieren una seguridad en su vivienda y controlar las luces de la vivienda mediante la aplicación a través de voz.
 
 •	Funciones
 
 o	**Alarma móvil**
 
-Al momento que el visitante toque el timbre de la casa, en el móvil se muestre un aviso con una alarma.
  
 o	**Ingreso a la aplicación**
 
-Cuando hay un aviso de alarma. El dueño de la casa ingresara a la aplicación. 
+En esta parte permitirá al usuario visualizar todo el interfaz conectarse a través de bluetooth
 
 o	**visualizar**
 
-La persona que utiliza la aplicación visualizara quien es y lo que hace en tiempo real.
+cuando se conecte con bluetooth al arduino mediante el celular estará en comunicación con todas las luces de la casa.
+lo cual esto permitirá al usuario controlar desde su móvil. mediante su voz
 
-o	**Fotos de prevención.**
-
-El usuario tendrá la opción de capturar la imagen cuando sea necesario, este se guardara. 
 
 **# REQUERIMIENTOS NO FUNCIONALES:**
 
-•	**Plataforma.**
-
-Esta aplicación funcionara solo en plataforma Android.
 
 •	**Lenguaje de programación.**
 
-Para el desarrollo de esta aplicación se empleará el editor o ID: Android Studio. 
+Para el desarrollo de la aplicacion de utilizara el lenguaje Java el editor Netbeans  
 
-•	**Base de datos**.
-
-El gestor de base de datos para el mejor desarrollo y jerárquico se empleará SQlite ello nos facilitará los recursos que sean necesarios. 
+para programar la funcionalidad del arduino uno se empleara en Editor Arduino.
 
 •	**Materiales necesarios.**
 
 Arduino Uno.
-Cámara.
 Protoboard.
-Otros componentes que sean necesarios.
+Leds.
+Zumbador.
+Sensor de Movimiento
+Bluetooth.
+Cables necesarios.
 
 **# Integrantes:** Fredy Salazar Osnayo.
 
-	     Fany Quispe Tello.
+	           Fany Quispe Tello.
+
+                   Jhonatan Smith Zea Huaman.
 
