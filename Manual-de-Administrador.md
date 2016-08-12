@@ -1,1 +1,1 @@
-![hol](https://www.facebook.com/photo.php?fbid=1094928993906256&set=a.392768230789006.91020.100001674963309&type=3&theater)
+[CLICK AQUI PARA VER EL MANUAL DEL ADMINSITRADOR](https://onedrive.live.com/?id=9CD0F95ACAA5F73C%21119&cid=9CD0F95ACAA5F73C)
