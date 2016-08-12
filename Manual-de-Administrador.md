@@ -1,0 +1,1 @@
+Aqui el Manual de Administrador
